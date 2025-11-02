@@ -126,6 +126,8 @@ async function displaySelectedCard (id,name,img) {
     const cardTypes = document.createElement("div");
 
     cardTypes.classList.add("cardTypes");
+    cardDesc.style.overflowY = "scroll";
+    cardDesc.style.maxHeight = "200px"
     cardAtk.innerText = cardDataRecieved.atk ? "ATK: "+cardDataRecieved.atk : "NA";
     cardDef.innerText = cardDataRecieved.def ? "DEF: "+cardDataRecieved.def : "NA";
     if(cardDataRecieved.types) {
